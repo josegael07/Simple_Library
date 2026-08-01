@@ -1,5 +1,5 @@
 const library = [];
-function addBookToLibrary(author, title, numPages, read) {
+function addBook(lib, author, title, numPages, read) {
     const newBook = {
         id: crypto.randomUUID(),
         author,
@@ -7,8 +7,14 @@ function addBookToLibrary(author, title, numPages, read) {
         numPages,
         read
     };
-    library.push(newBook);
+    lib.push(newBook);
 }
-console.log("hi");
+addBook(library, "author1", "One", 100, false);
+addBook(library, "author2", "Two", 200, false);
+addBook(library, "author3", "Three", 300, false);
+addBook(library, "author4", "Four", 400, false);
+library.forEach((book) => {
+    console.log(book.title);
+});
 export {};
 //# sourceMappingURL=index.js.map
