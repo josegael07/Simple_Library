@@ -1,7 +1,6 @@
 *{
     padding: 0;
     margin: 0;
-    font-size: 16px;
     font-family: 'Outfit', sans-serif;
     font-weight: 700;
 }
@@ -20,29 +19,30 @@ body{
 .header{
     display: flex;
     align-items: center;
-    padding: 2em 3em;
+    padding: clamp(1rem, calc(1rem + 0.5vw), 2rem) clamp(2rem, 3vw, 5rem);  /*  min, 1rem plus half a view percent, max  */
     background-color: #4A3728;
     color: white;
-    gap: 1em;
-    box-shadow: 0px 3px 3px rgba(0, 0, 0, .2);
+    gap: 1rem;
+    box-shadow: 0px .25rem .25rem rgba(0, 0, 0, .2);
 
     z-index: 1;
     grid-row: 1 / 2;
 }
 .header > div{
-    font-size: 3rem;
+    font-size: clamp(2rem, 3vw, 3rem);  /*  min, stay at 3 percent view, max  */
     letter-spacing: 1.5px;
     font-weight: 600;
-    text-shadow: 3px 2px 5px rgba(0, 0, 0, .2);
+    text-shadow: .2rem .12rem .3rem rgba(0, 0, 0, .2);
 }
 svg{
     fill: white;
-    height: 6em;
-    width: 6em;
-    filter: drop-shadow(3px 2px 5px rgba(0, 0, 0, .2));
+    height: clamp(3rem, 4vw, 5rem);
+    width: auto;
+    filter: drop-shadow(.2rem .12rem .3rem rgba(0, 0, 0, .2));
 }   
 
 /*  Card Library Section  */
+
 .lib-section{
     background-color: #F7F3EB;
     display: grid;
@@ -50,14 +50,122 @@ svg{
 
     grid-row: 2 / 3;
 }
-button{
+.new-book{
     background-color: #4F7A5A;
     color: white;
-    font-size: 2em;
+    font-size: clamp(1.5rem, 2.2vw, 2.5rem);
     border-width: 0px;
     border-radius: .5em;
-    padding: .25em .3em;
+    padding: clamp(.2rem, .5vw, .5rem) clamp(.3rem, .6vw, .7rem);    /*  clamp(.2rem, .5vw, .5rem) clamp(.25rem, .6vw, .7rem) */
     margin: .5em 0;
     width: fit-content;
     justify-self: center;
+    box-shadow: 0px 3px 3px rgba(0, 0, 0, .2);
+
+
 }
+.new-book:hover{
+    background-color: rgba(79, 122, 90, .8);
+}
+.new-book:active{
+    box-shadow: none;
+}
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+dialog:open {
+    font-size: clamp(.75rem, 1vw, 1rem);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+
+/*
+Use as refrence 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 100%;
+}
+
+body {
+    min-height: 100vh;
+
+    display: grid;
+    grid-template-rows: auto 1fr;
+
+    font-family: "Outfit", sans-serif;
+    font-weight: 700;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+
+    gap: 1rem;
+
+    padding: 1.5rem 2rem;
+
+    background-color: #4A3728;
+    color: white;
+
+    box-shadow: 0 0.2rem 0.3rem rgb(0 0 0 / 0.2);
+
+    z-index: 1;
+}
+
+.header > div {
+    font-size: 2.5rem;
+    font-weight: 600;
+
+    letter-spacing: 0.1rem;
+
+    text-shadow: 0.2rem 0.15rem 0.3rem rgb(0 0 0 / 0.2);
+}
+
+svg {
+    width: 4rem;
+    height: auto;
+
+    fill: white;
+
+    filter: drop-shadow(0.2rem 0.15rem 0.3rem rgb(0 0 0 / 0.2));
+}
+
+.lib-section {
+    display: grid;
+    grid-template-rows: auto 1fr;
+
+    background-color: #F7F3EB;
+
+    padding: 1.5rem;
+}
+
+button {
+    justify-self: center;
+
+    background-color: #4F7A5A;
+    color: white;
+
+    font-size: 1.5rem;
+
+    padding: 0.5em 1em;
+
+    border: none;
+    border-radius: 0.5rem;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #42674b;
+}
+*/
