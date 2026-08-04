@@ -31,7 +31,7 @@ body {
     grid-row: 1 / 2;
 }
 
-.header>div {
+.header > div {
     font-size: clamp(2rem, 3vw, 3rem);
     /*  min, stay at 3 percent view, max  */
     letter-spacing: 1.5px;
@@ -63,13 +63,10 @@ svg {
     border-width: 0px;
     border-radius: .5em;
     padding: clamp(.2rem, .5vw, .5rem) clamp(.3rem, .6vw, .7rem);
-    /*  clamp(.2rem, .5vw, .5rem) clamp(.25rem, .6vw, .7rem) */
     margin: .5em 0;
     width: fit-content;
     justify-self: center;
     box-shadow: 0px 3px 3px rgba(0, 0, 0, .2);
-
-
 }
 
 .new-book:hover {
@@ -128,4 +125,46 @@ select{
     border-radius: 5px;
     background-color: rgb(140, 123, 107);
     color: white;
+}
+
+.book-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: flex-start;
+    gap: 1.5rem;
+    padding: 1.5rem;
+}
+
+.book-card {
+    background-color: rgb(91, 124, 140);
+    color: white;
+    border-radius: 12px;
+    padding: 1rem 2rem;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .75rem;
+
+    outline: 3px solid rgb(46, 33, 25);
+    box-shadow: 0 3px 3px rgba(0, 0, 0, 0.5);
+    font-size: 1.2rem;
+}
+.book-card > h2{
+    font-size: 2rem;
+}
+.book-card > .action-buttons{
+    display: flex;
+    gap: .75rem;
+}
+.book-card > .action-buttons > button{
+    background-color: rgb(79, 122, 90);
+    border-radius: 6px;
+    padding: .1rem;
+    color: white;
+}
+button > svg{
+    height: 1.5rem;
+    width: auto;
 }
