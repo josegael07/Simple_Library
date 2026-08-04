@@ -27,8 +27,12 @@
 
         <button class="new-book">New Book</button>
 
-        <dialog id="book-modal">
+        <dialog id="book-modal" closedby ="any">
             <form id="book-form">
+                <h3>
+                    ADD BOOK
+                </h3>
+
                 <div class="form-row">
                     <label for="title">Book Title:</label>
                     <input id="title" type="text" required>
@@ -52,7 +56,7 @@
                     </select>
                 </div>
         
-                <div>
+                <div class="form-actions">
                     <button type="button" class="close-button">Close</button>
                     <button type="submit" class="add-button">Add Book</button>
                 </div>

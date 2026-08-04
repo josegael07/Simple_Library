@@ -78,7 +78,8 @@ form.addEventListener("submit", (event) => {
     updateStatus.type = "button";
     updateStatus.textContent = "Change status";
     updateStatus.addEventListener("click", () => {
-        readStatus.textContent = (readStatus.textContent === "Not Read") ? "Finished" : "Not Read";
+        currBook.read = !currBook.read;
+        readStatus.textContent = currBook.read ? "Finished" : "Not Read";
     });
     actionButtons.appendChild(updateStatus);
     actionButtons.appendChild(removeBookBtn);
