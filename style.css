@@ -84,7 +84,7 @@ dialog::backdrop {
 
 dialog:open {
     font-size: clamp(.75rem, 1vw, 1rem);
-    padding: 2rem;
+    padding: clamp(1.5rem, 2vw, 3rem);
     margin: auto;
     border-radius: 16px;
     color: rgb(46, 33, 25);
@@ -92,15 +92,15 @@ dialog:open {
 #book-form{
     display: flex;
     flex-direction: column;
-    font-size: 1.5rem;
-    gap: 1.5rem;
+    font-size: clamp(1.2rem, 1.5vw, 2.2rem);
+    gap: clamp(1.2rem, 1.5vw, 1.8rem);
 }
 .form-row > input{
-    height: 2rem;
-    width: 20rem;
+    height: clamp(1rem, 2vw, 3.2rem);
+    width: clamp(15rem, 20vw, 32rem);
     display: flex;
     flex-direction: column;
-    font-size: 1.2rem;
+    font-size: clamp(.8rem, 1.5vw, 2rem);
     color: rgb(140, 123, 107);
 }
 input:focus{
@@ -112,7 +112,7 @@ h3{
     text-align: center;
 }
 select{
-    font-size: 1.2rem;
+    font-size: clamp(.8rem, 1.2vw, 2rem);
 }
 .form-actions{
     display: flex;
@@ -120,7 +120,7 @@ select{
     gap: .5rem;
 }
 .form-actions > button{
-    font-size: 1.2rem;
+    font-size: clamp(1rem, 1.4vw, 2.5rem);
     padding: .2rem;
     border-radius: 5px;
     background-color: rgb(140, 123, 107);
@@ -132,7 +132,7 @@ select{
     flex-wrap: wrap;
     justify-content: center;
     align-content: flex-start;
-    gap: 1.5rem;
+    gap: clamp(2rem, 5vw, 8rem);
     padding: 1.5rem;
 }
 
@@ -140,31 +140,31 @@ select{
     background-color: rgb(91, 124, 140);
     color: white;
     border-radius: 12px;
-    padding: 1rem 2rem;
+    padding: clamp(.8rem, 1vw, 1.5rem) clamp(1.6rem, 2vw, 3rem);
 
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: .75rem;
+    gap: clamp(.6rem, .8vw, 1.2rem);
 
     outline: 3px solid rgb(46, 33, 25);
     box-shadow: 0 3px 3px rgba(0, 0, 0, 0.5);
-    font-size: 1.2rem;
+    font-size: clamp(.8rem, 1.2vw, 2rem);
 }
 .book-card > h2{
-    font-size: 2rem;
+    font-size: clamp(1.5rem, 2.2vw, 3.5rem);;
 }
 .book-card > .action-buttons{
     display: flex;
-    gap: .75rem;
+    gap: clamp(.1rem, .5vw, 1rem);;
 }
 .book-card > .action-buttons > button{
     background-color: rgb(79, 122, 90);
     border-radius: 6px;
-    padding: .1rem;
+    padding: clamp(.1rem, .2vw, .4rem);
     color: white;
 }
 button > svg{
-    height: 1.5rem;
+    height: clamp(1rem, 1.5vw, 2.3rem);
     width: auto;
 }
